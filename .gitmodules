@@ -1,0 +1,9 @@
+[submodule "ha_global_planner"]
+	path = ha_global_planner
+	url = git@github.com:hariharan20/ha_global_planner
+[submodule "csnav_gazebo"]
+	path = csnav_gazebo
+	url = git@github.com:hariharan20/csnav_gazebo
+[submodule "csnav_planner"]
+	path = csnav_planner
+	url = git@github.com:hariharan20/csnav_planner
